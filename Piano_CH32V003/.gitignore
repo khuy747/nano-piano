@@ -1,0 +1,8 @@
+/.tools/
+/blink.elf
+/blink.bin
+/blink_ext.bin
+/blink.hex
+/blink.lst
+/blink.map
+/blink-link.ld

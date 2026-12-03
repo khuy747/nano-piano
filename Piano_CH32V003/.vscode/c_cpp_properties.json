@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "name": "CH32V003",
+            "compilerPath": "${workspaceFolder}/.tools/xpack-riscv-none-elf-gcc-14.2.0-3/bin/riscv-none-elf-gcc.exe",
+            "compilerArgs": [
+                "-march=rv32ec",
+                "-mabi=ilp32e"
+            ],
+            "includePath": [
+                "${workspaceFolder}",
+                "${workspaceFolder}/vendor/ch32fun/ch32fun"
+            ],
+            "defines": [
+                "CH32V003"
+            ],
+            "cStandard": "c17",
+            "intelliSenseMode": "windows-gcc-x86"
+        }
+    ],
+    "version": 4
+}

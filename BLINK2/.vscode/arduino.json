@@ -1,0 +1,6 @@
+{
+    "sketch": "BLINK2\\BLINK2.ino",
+    "board": "arduino:avr:nano",
+    "port": "COM6",
+    "configuration": "cpu=atmega328"
+}
